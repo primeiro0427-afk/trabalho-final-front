@@ -1,0 +1,372 @@
+:root{ /* aqui ficam as variáveis, dá pra usar no CSS todo */
+    --cor-azul: #11294D; /* azul escuro da marca */
+    --cor-laranja: #FC831A; /* laranja dos botões */
+    --cor-fundo-claro: #F4F7FC; /* aquele fundo quase branco */
+    --cor-borda: #D2DEEE; /* cor das bordas dos campos */
+    --cor-texto: #667085; /* cinza dos textos */
+    --cor-texto-claro: #CBD9EE; /* texto claro em cima do azul */
+    --branco-principal: white; /* branco */
+    --fonte-principal: 'Inter', Arial, sans-serif; /* fonte do site, se a Inter falhar usa Arial */
+} /* fecha as variáveis */
+
+*{ /* o asterisco pega todos os elementos */
+    margin: 0; /* zera a margem que o navegador coloca sozinho */
+    padding: 0; /* zera o espaço interno também */
+    box-sizing: border-box; /* padding e borda entram na conta da largura */
+} /* fecha o asterisco */
+
+html{ /* a página inteira */
+    scroll-behavior: smooth; /* clicou no menu, a tela desliza em vez de pular */
+} /* fecha o html */
+
+body{ /* estilo geral da página */
+    font-family: var(--fonte-principal); /* usa a nossa fonte */
+    color: var(--cor-azul); /* cor padrão do texto */
+    background-color: var(--branco-principal); /* fundo branco */
+} /* fecha o body */
+
+.container{ /* caixa que segura o conteúdo no meio */
+    width: 90%; /* ocupa 90% da tela */
+    max-width: 1200px; /* mas não passa de 1200px, igual no Figma */
+    margin: 0 auto; /* o auto divide a sobra dos lados e centraliza */
+} /* fecha o container */
+
+.topo{ /* faixa do cabeçalho */
+    background-color: var(--cor-azul); /* fundo azul */
+} /* fecha o topo */
+
+.topo_conteudo{ /* organização de dentro do topo */
+    display: flex; /* coloca logo e menu na mesma linha */
+    justify-content: space-between; /* joga um pra cada ponta */
+    align-items: center; /* centraliza na vertical */
+    min-height: 80px; /* altura do cabeçalho */
+} /* fecha o conteúdo do topo */
+
+.logo{ /* nome da marca */
+    color: var(--branco-principal); /* texto branco */
+    font-size: 22px; /* tamanho da letra */
+    font-weight: 700; /* negrito */
+    text-decoration: none; /* tira o sublinhado do link */
+} /* fecha o logo */
+
+.botao_menu{ /* botão dos três risquinhos */
+    display: none; /* fica escondido no computador */
+} /* fecha o botão do menu */
+
+.menu ul{ /* lista de dentro do menu */
+    list-style: none; /* tira as bolinhas */
+    display: flex; /* links um do lado do outro */
+    align-items: center; /* alinha todo mundo no meio */
+    gap: 28px; /* espaço entre os itens */
+} /* fecha a lista do menu */
+
+.menu_link{ /* links de texto do menu */
+    color: var(--branco-principal); /* texto branco */
+    font-size: 15px; /* tamanho da letra */
+    text-decoration: none; /* sem sublinhado */
+} /* fecha o link do menu */
+
+.menu_link:hover{ /* quando passa o mouse no link */
+    color: var(--cor-laranja); /* ele fica laranja */
+} /* fecha o hover do link */
+
+.botao{ /* botão padrão do site */
+    display: inline-flex; /* deixa ter tamanho e centralizar o texto */
+    justify-content: center; /* texto no meio na horizontal */
+    align-items: center; /* texto no meio na vertical */
+    min-width: 200px; /* largura mínima */
+    height: 44px; /* altura */
+    padding: 0 16px; /* respiro dos lados */
+    background-color: var(--cor-laranja); /* fundo laranja */
+    color: var(--branco-principal); /* texto branco */
+    border: 2px solid var(--cor-laranja); /* borda da mesma cor */
+    border-radius: 8px; /* canto arredondado */
+    font-family: inherit; /* o button não herda a fonte sozinho */
+    font-size: 14px; /* tamanho da letra */
+    font-weight: 700; /* negrito */
+    text-decoration: none; /* sem sublinhado */
+    cursor: pointer; /* vira a mãozinha */
+} /* fecha o botão */
+
+.botao:hover{ /* quando passa o mouse no botão */
+    filter: brightness(0.9); /* escurece um pouquinho */
+} /* fecha o hover do botão */
+
+.botao_secundario{ /* segunda versão do botão */
+    background-color: var(--branco-principal); /* fundo branco */
+    color: var(--cor-azul); /* texto azul */
+    border-color: var(--cor-azul); /* borda azul */
+} /* fecha o botão secundário */
+
+.destaque{ /* faixa de apresentação */
+    background-color: var(--cor-fundo-claro); /* fundo clarinho */
+    padding: 40px 0; /* espaço em cima e embaixo */
+} /* fecha o destaque */
+
+.destaque_conteudo{ /* texto e gráfico */
+    display: grid; /* monta em grade */
+    grid-template-columns: 1fr 1fr; /* duas colunas do mesmo tamanho */
+    gap: 40px; /* espaço entre as colunas */
+    align-items: center; /* alinha as duas no meio */
+} /* fecha o conteúdo do destaque */
+
+.destaque_titulo{ /* título grandão */
+    max-width: 620px; /* faz o título quebrar linha igual no Figma */
+    font-size: 48px; /* tamanho da letra */
+    line-height: 1.2; /* espaço entre as linhas */
+    margin-bottom: 16px; /* espaço embaixo */
+} /* fecha o título */
+
+.destaque_texto{ /* texto embaixo do título */
+    max-width: 560px; /* não deixa a linha ficar comprida demais */
+    color: var(--cor-texto); /* cinza */
+    font-size: 18px; /* tamanho da letra */
+    line-height: 1.3; /* espaço entre as linhas */
+} /* fecha o texto */
+
+.botoes{ /* caixa dos dois botões */
+    display: flex; /* um do lado do outro */
+    flex-wrap: wrap; /* se não couber, desce pra linha de baixo */
+    gap: 16px; /* espaço entre eles */
+    margin-top: 32px; /* distância do texto */
+} /* fecha os botões */
+
+.destaque_imagem{ /* o gráfico */
+    width: 100%; /* acompanha o tamanho da coluna */
+    max-width: 520px; /* mas não passa disso */
+    justify-self: end; /* encosta na direita */
+} /* fecha a imagem */
+
+.recursos{ /* faixa dos recursos */
+    padding: 32px 0 40px; /* espaço em cima, dos lados e embaixo */
+} /* fecha os recursos */
+
+.secao_titulo{ /* título de cada faixa */
+    font-size: 32px; /* tamanho da letra */
+    margin-bottom: 24px; /* espaço embaixo */
+} /* fecha o título da faixa */
+
+.cards{ /* caixa que junta os cards */
+    display: flex; /* cards lado a lado */
+    gap: 24px; /* espaço entre eles */
+} /* fecha os cards */
+
+.card{ /* cada card */
+    flex: 1; /* todos dividem o espaço por igual */
+    min-width: 0; /* deixa o card encolher em tela menor */
+    min-height: 210px; /* altura mínima */
+    padding: 24px; /* respiro por dentro */
+    background-color: var(--cor-fundo-claro); /* fundo clarinho */
+    border-radius: 12px; /* canto arredondado */
+} /* fecha o card */
+
+.card_numero{ /* quadradinho do número */
+    display: flex; /* pra conseguir centralizar o número */
+    justify-content: center; /* meio na horizontal */
+    align-items: center; /* meio na vertical */
+    width: 40px; /* largura */
+    height: 40px; /* altura */
+    margin-bottom: 16px; /* espaço embaixo */
+    background-color: var(--cor-laranja); /* fundo laranja */
+    color: var(--branco-principal); /* número branco */
+    border-radius: 8px; /* canto arredondado */
+    font-weight: 700; /* negrito */
+} /* fecha o número */
+
+.card_titulo{ /* título do card */
+    font-size: 20px; /* tamanho da letra */
+    margin-bottom: 12px; /* espaço embaixo */
+} /* fecha o título do card */
+
+.card_texto{ /* texto do card */
+    color: var(--cor-texto); /* cinza */
+    font-size: 14px; /* tamanho da letra */
+    line-height: 1.4; /* espaço entre as linhas */
+} /* fecha o texto do card */
+
+.planos{ /* faixa dos planos */
+    padding: 40px 0 80px; /* espaço em cima e embaixo */
+} /* fecha os planos */
+
+.card_plano{ /* ajuste só dos cards de plano */
+    display: flex; /* liga o flex dentro do card */
+    flex-direction: column; /* um item embaixo do outro */
+    min-height: 330px; /* card mais alto */
+    padding-top: 40px; /* mais respiro em cima */
+} /* fecha o card de plano */
+
+.card_lista{ /* lista do plano */
+    list-style: none; /* sem bolinhas */
+    margin-top: 16px; /* distância do nome */
+    margin-bottom: 24px; /* distância do botão */
+    color: var(--cor-texto); /* cinza */
+    font-size: 18px; /* tamanho da letra */
+    line-height: 1.4; /* espaço entre as linhas */
+} /* fecha a lista */
+
+.card_plano .botao{ /* botão que tá dentro do plano */
+    margin-top: auto; /* empurra o botão pro fim do card */
+    align-self: flex-start; /* não estica, fica na esquerda */
+    width: 200px; /* largura igual no Figma */
+    max-width: 100%; /* se o card ficar estreito o botão diminui junto */
+    min-width: 0; /* tira os 200px mínimos do botão padrão */
+} /* fecha o botão do plano */
+
+.chamada{ /* faixa azul de chamada */
+    background-color: var(--cor-azul); /* fundo azul */
+    color: var(--branco-principal); /* texto branco */
+    padding: 32px 0; /* espaço em cima e embaixo */
+} /* fecha a chamada */
+
+.chamada .secao_titulo{ /* título só dessa faixa */
+    margin-bottom: 20px; /* distância do botão */
+} /* fecha o título da chamada */
+
+.contato{ /* faixa do formulário */
+    padding: 60px 0 44px; /* espaço em cima e embaixo */
+} /* fecha o contato */
+
+.contato_conteudo{ /* formulário e card azul */
+    display: grid; /* monta em grade */
+    grid-template-columns: 1.23fr 1fr; /* a primeira coluna é um pouco maior */
+    gap: 40px; /* espaço entre as colunas */
+    align-items: start; /* cada um fica com a sua altura, alinhados em cima */
+} /* fecha o conteúdo do contato */
+
+.formulario{ /* caixa do formulário */
+    display: flex; /* liga o flex */
+    flex-direction: column; /* campos um embaixo do outro */
+    padding: 20px 32px 32px; /* respiro por dentro */
+    background-color: var(--cor-fundo-claro); /* fundo clarinho */
+    border-radius: 12px; /* canto arredondado */
+} /* fecha o formulário */
+
+.formulario label{ /* textos em cima dos campos */
+    margin: 12px 0 6px; /* espaço em cima e embaixo */
+    font-size: 14px; /* tamanho da letra */
+    font-weight: 700; /* negrito */
+} /* fecha o label */
+
+.formulario input, .formulario textarea{ /* campos do formulário */
+    width: 100%; /* largura total */
+    height: 48px; /* altura do campo */
+    padding: 0 12px; /* respiro dos lados */
+    border: 1px solid var(--cor-borda); /* borda fininha */
+    border-radius: 8px; /* canto arredondado */
+    font-family: inherit; /* mesma fonte do site */
+    font-size: 16px; /* 16px evita o zoom automático no iPhone */
+    color: var(--cor-azul); /* cor do que a pessoa digita */
+} /* fecha os campos */
+
+.formulario textarea{ /* só o campo da mensagem */
+    height: 96px; /* mais alto */
+    padding: 12px; /* respiro por dentro */
+    resize: vertical; /* só deixa aumentar pra baixo */
+} /* fecha o textarea */
+
+.formulario .botao{ /* botão de enviar */
+    align-self: flex-start; /* fica na esquerda sem esticar */
+} /* fecha o botão de enviar */
+
+.aviso{ /* mensagem de erro ou de sucesso */
+    min-height: 20px; /* guarda o espaço pra tela não pular */
+    margin: 12px 0; /* espaço em cima e embaixo */
+    color: #B42318; /* vermelho de erro */
+    font-size: 14px; /* tamanho da letra */
+    font-weight: 700; /* negrito */
+} /* fecha o aviso */
+
+.aviso.sucesso{ /* quando o aviso também tem a classe sucesso */
+    color: #067647; /* fica verde */
+} /* fecha o sucesso */
+
+.info{ /* card azul do contato */
+    min-height: 250px; /* altura mínima */
+    padding: 32px; /* respiro por dentro */
+    background-color: var(--cor-azul); /* fundo azul */
+    color: var(--branco-principal); /* texto branco */
+    border-radius: 12px; /* canto arredondado */
+} /* fecha o card */
+
+.info_titulo{ /* título do card azul */
+    font-size: 22px; /* tamanho da letra */
+    margin-bottom: 32px; /* espaço embaixo */
+} /* fecha o título */
+
+.info p{ /* parágrafos do card */
+    color: var(--cor-texto-claro); /* texto claro */
+    line-height: 1.6; /* espaço entre as linhas */
+    overflow-wrap: anywhere; /* quebra o e-mail se a tela for pequena */
+} /* fecha os parágrafos */
+
+.info a{ /* links do card */
+    color: inherit; /* mesma cor do texto em volta */
+} /* fecha os links */
+
+.rodape{ /* rodapé */
+    padding: 32px 0; /* espaço em cima e embaixo */
+    background-color: var(--cor-azul); /* fundo azul */
+    color: var(--cor-texto-claro); /* texto claro */
+    font-size: 14px; /* letra menor */
+} /* fecha o rodapé */
+
+@media screen and (max-width: 768px){ /* daqui pra baixo só vale em tela de até 768px, tipo celular */
+
+    .topo_conteudo{ /* topo no celular */
+        flex-wrap: wrap; /* deixa o menu descer */
+        padding: 16px 0; /* espaço em cima e embaixo */
+    } /* fecha o topo no celular */
+
+    .botao_menu{ /* os três risquinhos */
+        display: block; /* agora aparece */
+        background: transparent; /* sem fundo */
+        border: 0; /* sem borda */
+        color: var(--branco-principal); /* branco */
+        font-size: 28px; /* tamanho do ícone */
+        cursor: pointer; /* mãozinha */
+    } /* fecha o botão */
+
+    .menu{ /* menu no celular */
+        display: none; /* começa escondido */
+        width: 100%; /* ocupa a linha toda */
+    } /* fecha o menu */
+
+    .menu.aberto{ /* quando o JavaScript coloca a classe aberto */
+        display: block; /* o menu aparece */
+    } /* fecha o menu aberto */
+
+    .menu ul{ /* lista no celular */
+        flex-direction: column; /* um embaixo do outro */
+        gap: 16px; /* espaço entre eles */
+        padding-top: 16px; /* distância do topo */
+    } /* fecha a lista */
+
+    .destaque_conteudo, .contato_conteudo{ /* as áreas de duas colunas */
+        grid-template-columns: 1fr; /* viram uma coluna só */
+    } /* fecha as colunas */
+
+    .destaque_titulo{ /* título no celular */
+        font-size: 34px; /* letra menor */
+    } /* fecha o título */
+
+    .destaque_imagem{ /* gráfico no celular */
+        justify-self: center; /* fica no meio */
+    } /* fecha o gráfico */
+
+    .secao_titulo{ /* títulos das faixas */
+        font-size: 26px; /* letra menor */
+    } /* fecha os títulos */
+
+    .cards{ /* cards no celular */
+        flex-direction: column; /* um embaixo do outro */
+    } /* fecha os cards */
+
+    .card_plano{ /* planos no celular */
+        min-height: auto; /* altura só do que precisa */
+    } /* fecha os planos */
+
+    .formulario{ /* formulário no celular */
+        padding: 12px 20px 20px; /* menos respiro */
+    } /* fecha o formulário */
+
+} 
