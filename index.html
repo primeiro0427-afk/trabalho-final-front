@@ -1,0 +1,159 @@
+<!DOCTYPE html> 
+<html lang="pt-br"> 
+<head> 
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- ajusta a página na largura do celular -->
+    <title>Recruta Vendas Brasil</title> 
+    <link rel="icon" href="img/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com"> <!-- já vai abrindo a conexão com o Google Fonts -->
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin> <!-- mesma coisa pro servidor que guarda a fonte -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet"> <!-- puxa a fonte Inter -->
+    <link rel="stylesheet" href="css/style.css"> <!-- liga o CSS nessa página -->
+</head>
+<body>
+    <header id="inicio" class="topo"> <!-- cabeçalho, a faixa azul lá de cima -->
+        <div class="container topo_conteudo"> <!-- caixa que centraliza e organiza o topo -->
+            <a href="#inicio" class="logo">Recruta Vendas Brasil</a> <!-- nome da marca, clica e volta pro início -->
+            <button type="button" id="botaoMenu" class="botao_menu" aria-label="Abrir menu">&#9776;</button> <!-- botão dos três risquinhos, só aparece no cel -->
+            <nav id="menu" class="menu"> <!-- área de navegação -->
+                <ul> <!-- lista dos links -->
+                    <li><a href="#inicio" class="menu_link">Início</a></li> <!-- desce ou sobe até o id inicio -->
+                    <li><a href="#planos" class="menu_link">Planos</a></li> <!-- rola até o id planos -->
+                    <li><a href="#contato" class="menu_link">Contato</a></li> <!-- rola até o id contato -->
+                    <li><a href="#contato" class="botao">Falar com especialista</a></li> <!-- botão laranja do topo -->
+                </ul> 
+            </nav> <!-- fecha o menu -->
+        </div> <!-- fecha a caixa do topo -->
+    </header> <!-- fecha o cabeçalho -->
+
+    <main> <!-- conteúdo principal da página -->
+
+        <section class="destaque"> 
+            <div class="container destaque_conteudo">
+                <div> <!-- coluna do texto -->
+                    <h1 class="destaque_titulo">Organize e escale as vendas do seu negócio</h1>
+                    <p class="destaque_texto">Controle leads, funil de vendas e metas do seu time comercial em um só lugar.</p>
+                    <div class="botoes"> <!-- junta os dois botões -->
+                        <a href="#contato" class="botao">Começar agora</a> 
+                        <a href="#planos" class="botao botao_secundario">Ver planos</a> <!-- botão branco com borda -->
+                    </div> 
+                </div> 
+                <img src="img/grafico.svg" alt="Gráfico mostrando o crescimento das vendas" class="destaque_imagem"> 
+            </div> <!-- fecha as duas colunas -->
+        </section> <!-- fecha a faixa de apresentação -->
+
+        <section class="recursos"> 
+            <div class="container"> <!-- centraliza o conteúdo -->
+                <h2 class="secao_titulo">Tudo que seu time comercial precisa</h2> 
+                <div class="cards"> 
+                    <article class="card"> <!-- primeiro card -->
+                        <span class="card_numero">1</span> <!-- quadradinho com o número -->
+                        <h3 class="card_titulo">Gestão de leads</h3> 
+                        <p class="card_texto">Centralize contatos e acompanhe cada oportunidade até o fechamento.</p> 
+                    </article> <!-- fecha o primeiro card -->
+                    <article class="card"> <!-- segundo card -->
+                        <span class="card_numero">2</span> <!-- número do card -->
+                        <h3 class="card_titulo">Funil de vendas</h3> <!-- título do card -->
+                        <p class="card_texto">Visualize cada etapa da negociação e saiba onde agir.</p> <!-- explicação do card -->
+                    </article> <!-- fecha o segundo card -->
+                    <article class="card"> <!-- terceiro card -->
+                        <span class="card_numero">3</span> <!-- número do card -->
+                        <h3 class="card_titulo">Relatórios de desempenho</h3> <!-- título do card -->
+                        <p class="card_texto">Acompanhe metas, conversão e resultados do time em tempo real.</p> <!-- explicação do card -->
+                    </article> <!-- fecha o terceiro card -->
+                </div> <!-- fecha os cards -->
+            </div> <!-- fecha a caixa central -->
+        </section> <!-- fecha a faixa dos recursos -->
+
+        <section id="planos"> <!-- parte dos planos -->
+            <div class="destaque"> <!-- faixa clara com o título -->
+                <div class="container"> <!-- centraliza o conteúdo -->
+                    <h2 class="destaque_titulo">Planos para cada fase da sua operação</h2> <!-- título dos planos -->
+                    <p class="destaque_texto">Escolha o plano ideal e comece a organizar suas vendas hoje.</p> <!-- texto de apoio -->
+                </div> <!-- fecha a caixa central -->
+            </div> <!-- fecha a faixa clara -->
+            <div class="planos"> <!-- área dos três planos -->
+                <div class="container cards"> <!-- centraliza e coloca os planos lado a lado -->
+                    <article class="card card_plano"> <!-- plano 1 -->
+                        <h3 class="card_titulo">Essencial</h3> <!-- nome do plano -->
+                        <ul class="card_lista"> <!-- lista do que vem no plano -->
+                            <li>R$ 97 por mês</li> <!-- preço -->
+                            <li>Até 3 usuários</li> <!-- quantidade de usuários -->
+                            <li>Gestão de leads</li> <!-- o que libera -->
+                        </ul> <!-- fecha a lista -->
+                        <a href="#contato" class="botao botao_plano" data-plano="Essencial">Escolher plano</a> <!-- rola pro contato, o data-plano guarda o nome do plano -->
+                    </article> <!-- fecha o plano 1 -->
+                    <article class="card card_plano"> <!-- plano 2 -->
+                        <h3 class="card_titulo">Profissional</h3> <!-- nome do plano -->
+                        <ul class="card_lista"> <!-- lista do que vem no plano -->
+                            <li>R$ 197 por mês</li> <!-- preço -->
+                            <li>Até 10 usuários</li> <!-- quantidade de usuários -->
+                            <li>Funil de vendas</li> <!-- o que libera -->
+                        </ul> <!-- fecha a lista -->
+                        <a href="#contato" class="botao botao_plano" data-plano="Profissional">Escolher plano</a> <!-- rola pro contato, o data-plano guarda o nome do plano -->
+                    </article> <!-- fecha o plano 2 -->
+                    <article class="card card_plano"> <!-- plano 3 -->
+                        <h3 class="card_titulo">Empresarial</h3> <!-- nome do plano -->
+                        <ul class="card_lista"> <!-- lista do que vem no plano -->
+                            <li>Sob consulta</li> <!-- preço -->
+                            <li>Usuários ilimitados</li> <!-- quantidade de usuários -->
+                            <li>Relatórios avançados</li> <!-- o que libera -->
+                        </ul> <!-- fecha a lista -->
+                        <a href="#contato" class="botao botao_plano" data-plano="Empresarial">Escolher plano</a> <!-- rola pro contato, o data-plano guarda o nome do plano -->
+                    </article> <!-- fecha o plano 3 -->
+                </div> <!-- fecha os planos -->
+            </div> <!-- fecha a área dos planos -->
+        </section> <!-- fecha a parte dos planos -->
+
+        <section class="chamada"> <!-- faixa azul que chama a pessoa pra ação -->
+            <div class="container"> <!-- centraliza o conteúdo -->
+                <h2 class="secao_titulo">Pronto para organizar suas vendas?</h2> <!-- pergunta da chamada -->
+                <a href="#contato" class="botao">Começar agora</a> <!-- leva pro contato -->
+            </div> <!-- fecha a caixa central -->
+        </section> <!-- fecha a chamada -->
+
+        <section id="contato"> <!-- parte do contato -->
+            <div class="destaque"> <!-- faixa clara com o título -->
+                <div class="container"> <!-- centraliza o conteúdo -->
+                    <h2 class="destaque_titulo">Fale com um especialista</h2> <!-- título do contato -->
+                    <p class="destaque_texto">Conte um pouco sobre o seu time comercial e respondemos em até 1 dia útil.</p> <!-- texto de apoio -->
+                </div> <!-- fecha a caixa central -->
+            </div> <!-- fecha a faixa clara -->
+            <div class="contato"> <!-- área do formulário -->
+                <div class="container contato_conteudo"> <!-- divide em formulário e card azul -->
+
+                    <form id="formContato" class="formulario" novalidate> <!-- o novalidate desliga o aviso do navegador pra valer o nosso -->
+                        <label for="inputNome">Nome*</label> <!-- o for liga o texto ao campo que tem o mesmo id -->
+                        <input type="text" id="inputNome" name="nome" autocomplete="name"> <!-- campo do nome -->
+                        <label for="inputEmail">E-mail*</label> <!-- texto do campo de e-mail -->
+                        <input type="email" id="inputEmail" name="email" autocomplete="email"> <!-- campo do e-mail -->
+                        <label for="inputWhats">WhatsApp*</label> <!-- texto do campo do WhatsApp -->
+                        <input type="tel" id="inputWhats" name="whatsapp" autocomplete="tel-national"> <!-- campo do telefone, no celular abre o teclado numérico -->
+                        <label for="inputMensagem">Mensagem</label> <!-- texto do campo da mensagem -->
+                        <textarea id="inputMensagem" name="mensagem"></textarea> <!-- campo grande, pra escrever mais -->
+                        <p id="resultado" class="aviso" aria-live="polite"></p> <!-- começa vazio, o JavaScript escreve o aviso aqui -->
+                        <button type="submit" class="botao">Enviar mensagem</button> <!-- botão que envia o formulário -->
+                    </form> <!-- fecha o formulário -->
+
+                    <aside class="info"> <!-- card azul com informação extra -->
+                        <h3 class="info_titulo">Fale com a nossa equipe</h3> <!-- título do card -->
+                        <p>E-mail: <a href="mailto:recrutavendasbrasil@gmail.com">recrutavendasbrasil@gmail.com</a></p> <!-- o mailto abre o app de e-mail -->
+                        <p>WhatsApp: <a href="https://wa.me/5563999346029" target="_blank" rel="noopener">(63) 99934-6029</a></p> <!-- o wa.me abre a conversa em outra aba -->
+                        <p>Segunda a sexta, das 8h às 18h</p> <!-- horário de atendimento -->
+                    </aside> <!-- fecha o card azul -->
+
+                </div> <!-- fecha as duas colunas -->
+            </div> <!-- fecha a área do formulário -->
+        </section> <!-- fecha a parte do contato -->
+
+    </main> <!-- fecha o conteúdo principal -->
+
+    <footer class="rodape"> <!-- rodapé -->
+        <div class="container"> <!-- centraliza o conteúdo -->
+            <p>&copy; 2026 Recruta Vendas Brasil. Todos os direitos reservados.</p> <!-- o &copy; vira aquele C na bolinha -->
+        </div> <!-- fecha a caixa central -->
+    </footer> <!-- fecha o rodapé -->
+
+    <script src="js/script.js"></script> <!-- liga o JavaScript, no final pra página já ter carregado -->
+</body> <!-- fecha o corpo -->
+</html> <!-- fim da página -->
